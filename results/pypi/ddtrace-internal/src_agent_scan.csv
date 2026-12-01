@@ -1,0 +1,14 @@
+rel_path,language,ais,risk,gss,coverage,injection_vectors,sdk_found,agent_patterns,dangerous_exec,signals
+ddtrace_internal-0.3.0/src/_ddtrace_internal/modules.py,Python,40,ELEVATED,0,full,0,,LlmAgent,builds an AI agent that chooses and runs its own actions (LlmAgent),agent_orchestration(LlmAgent)
+ddtrace_internal-0.3.0/pyproject.toml,text (.toml),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/setup.cfg,text (.cfg),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/PKG-INFO,text (PKG-INFO),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/setup.py,Python,0,NORMAL,0,full,0,,,,
+ddtrace_internal-0.3.0/README.md,text (.md),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/src/ddtrace_internal.egg-info/dependency_links.txt,text (.txt),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/src/ddtrace_internal.egg-info/PKG-INFO,text (PKG-INFO),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/src/ddtrace_internal.egg-info/SOURCES.txt,text (.txt),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/src/ddtrace_internal.egg-info/top_level.txt,text (.txt),0,NORMAL,0,text,0,,,,
+ddtrace_internal-0.3.0/src/_ddtrace_internal/codeowners.py,Python,0,NORMAL,0,full,0,,,,
+ddtrace_internal-0.3.0/src/_ddtrace_internal/__init__.py,Python,0,NORMAL,0,full,0,,,,
+ddtrace_internal-0.3.0/src/_ddtrace_internal/py.typed,text (.typed),0,NORMAL,0,text,0,,,,

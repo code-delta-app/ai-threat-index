@@ -1,14 +1,14 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T10:07:00.352807Z",
+  "generated": "2026-12-01T20:25:16.190672Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
   },
   "project": "",
   "summary": {
-    "files_scanned": 4510,
+    "files_scanned": 4558,
     "files_flagged": 4,
     "critical": 0,
     "high": 0,
@@ -28,7 +28,7 @@
   "committed_credentials": [],
   "findings": [
     {
-      "file": "ty-0.0.95/ruff/crates/ruff_python_formatter/resources/test/fixtures/black/cases/function.py",
+      "file": "ty-1.0.0/ruff/crates/ruff_python_parser/resources/inline/ok/decorator_expression_eval_hack_py38.py",
       "language": "Python",
       "risk": "ELEVATED",
       "ais": 50,
@@ -43,7 +43,7 @@
       }
     },
     {
-      "file": "ty-0.0.95/ruff/crates/ruff_python_formatter/resources/test/fixtures/black/cases/fmtonoff.py",
+      "file": "ty-1.0.0/ruff/crates/ruff_python_formatter/resources/test/fixtures/black/cases/fmtonoff.py",
       "language": "Python",
       "risk": "ELEVATED",
       "ais": 50,
@@ -58,7 +58,7 @@
       }
     },
     {
-      "file": "ty-0.0.95/ruff/crates/ruff_python_parser/resources/inline/ok/decorator_expression_eval_hack_py38.py",
+      "file": "ty-1.0.0/ruff/crates/ruff_python_formatter/resources/test/fixtures/black/cases/function.py",
       "language": "Python",
       "risk": "ELEVATED",
       "ais": 50,
@@ -73,7 +73,7 @@
       }
     },
     {
-      "file": "ty-0.0.95/python/ty/__main__.py",
+      "file": "ty-1.0.0/python/ty/__main__.py",
       "language": "Python",
       "risk": "ELEVATED",
       "ais": 40,
@@ -88,7 +88,7 @@
       }
     },
     {
-      "file": "ty-0.0.95/ruff/crates/ty_python_semantic/src/types/function.rs",
+      "file": "ty-1.0.0/ruff/crates/ty_python_semantic/src/types/function.rs",
       "language": "Rust",
       "risk": "NORMAL",
       "ais": 20,
@@ -103,7 +103,7 @@
       }
     },
     {
-      "file": "ty-0.0.95/ruff/crates/ty_python_semantic/src/types/infer/builder/function.rs",
+      "file": "ty-1.0.0/ruff/crates/ty_python_semantic/src/types/infer/builder/function.rs",
       "language": "Rust",
       "risk": "NORMAL",
       "ais": 20,
@@ -118,12 +118,12 @@
       }
     },
     {
-      "file": "ty-0.0.95/ruff/crates/ty_module_resolver/src/resolve.rs",
+      "file": "ty-1.0.0/ruff/crates/ty_module_resolver/src/resolve.rs",
       "language": "Rust",
       "risk": "NORMAL",
       "ais": 20,
       "signals": [
-        "dynamic_import(x10)"
+        "dynamic_import(x9)"
       ],
       "flags": {
         "foreign_egress": false,
@@ -133,7 +133,22 @@
       }
     },
     {
-      "file": "ty-0.0.95/ruff/crates/ty_module_resolver/src/list.rs",
+      "file": "ty-1.0.0/ruff/crates/ty_module_resolver/src/list.rs",
+      "language": "Rust",
+      "risk": "NORMAL",
+      "ais": 20,
+      "signals": [
+        "dynamic_import(x1)"
+      ],
+      "flags": {
+        "foreign_egress": false,
+        "non_allied_jurisdiction": false,
+        "cost_risk": false,
+        "rogue_pattern": false
+      }
+    },
+    {
+      "file": "ty-1.0.0/ruff/crates/ty_ide/src/will_rename.rs",
       "language": "Rust",
       "risk": "NORMAL",
       "ais": 20,

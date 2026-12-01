@@ -1,14 +1,14 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:37.002696Z",
+  "generated": "2026-12-01T20:13:56.204057Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
   },
   "project": "",
   "summary": {
-    "files_scanned": 272,
+    "files_scanned": 282,
     "files_flagged": 0,
     "critical": 0,
     "high": 0,

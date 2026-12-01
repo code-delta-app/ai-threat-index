@@ -1,18 +1,18 @@
 {
   "summary": {
-    "total_files": 108,
-    "flagged_files": 71,
+    "total_files": 110,
+    "flagged_files": 72,
     "critical_files": 0,
-    "high_files": 55,
-    "elevated_files": 16,
-    "normal_files": 37,
-    "flagged_ai_files": 71,
+    "high_files": 58,
+    "elevated_files": 14,
+    "normal_files": 38,
+    "flagged_ai_files": 72,
     "flagged_exec_only_files": 0,
     "mode": "snapshot",
-    "summary_text": "Scanned 108 file(s): 0 CRITICAL, 55 HIGH, 16 ELEVATED. AI SDKs detected: claude_agent_sdk, mcp. Coverage: 90 file(s) with full language rules, 5 at endpoint level (shell/CI recipes and Objective-C: endpoint and launch rules), 0 binary file(s) examined through their printable text (images, PDFs, archives, executables, models: endpoints, encoded payloads and the language rules at HIGH/CRITICAL), 13 at text-level (endpoints, encoded payloads and dangerous Markdown code blocks; ELEVATED at most). "
+    "summary_text": "Scanned 110 file(s): 0 CRITICAL, 58 HIGH, 14 ELEVATED. AI SDKs detected: claude_agent_sdk, mcp. Coverage: 92 file(s) with full language rules, 5 at endpoint level (shell/CI recipes and Objective-C: endpoint and launch rules), 0 binary file(s) examined through their printable text (images, PDFs, archives, executables, models: endpoints, encoded payloads and the language rules at HIGH/CRITICAL), 13 at text-level (endpoints, encoded payloads and dangerous Markdown code blocks; ELEVATED at most). "
   },
   "sdk_inventory": {
-    "claude_agent_sdk": 52,
+    "claude_agent_sdk": 53,
     "mcp": 8
   },
   "agent_artifacts": {
@@ -26,7 +26,7 @@
   },
   "files": [
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_update_cli_version.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_update_cli_version.py",
       "language": "Python",
       "ais": 100,
       "risk": "HIGH",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_close_cancellation.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_close_cancellation.py",
       "language": "Python",
       "ais": 100,
       "risk": "HIGH",
@@ -71,7 +71,30 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_sessions.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_client_app.py",
+      "language": "Python",
+      "ais": 100,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "subprocess/shell execution with variables (2 occurrence(s))"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "subprocess_variable_execution(x2)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_sessions.py",
       "language": "Python",
       "ais": 100,
       "risk": "HIGH",
@@ -94,7 +117,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/__init__.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/__init__.py",
       "language": "Python",
       "ais": 98,
       "risk": "HIGH",
@@ -118,7 +141,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/query.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/query.py",
       "language": "Python",
       "ais": 98,
       "risk": "HIGH",
@@ -141,7 +164,30 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_verbatim_prompts.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_session_mutations.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 2,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(2)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_verbatim_prompts.py",
       "language": "Python",
       "ais": 98,
       "risk": "HIGH",
@@ -165,7 +211,215 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_query.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_session_helpers_store.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_session_summary.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_session_resume.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk",
+        "ClaudeSDKClient"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_mcp_large_output.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_subprocess_buffering.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_example_s3_session_store_live.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_session_store_anyio.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_message_parser.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_example_s3_session_store.py",
+      "language": "Python",
+      "ais": 98,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 1,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)",
+        "prompt_injection_partial(1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_query.py",
       "language": "Python",
       "ais": 98,
       "risk": "HIGH",
@@ -189,284 +443,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_session_resume.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk",
-        "ClaudeSDKClient"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_session_summary.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_session_mutations.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 2,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(2)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_example_s3_session_store.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_subprocess_buffering.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_message_parser.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_mcp_large_output.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_session_helpers_store.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_session_store_anyio.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_example_s3_session_store_live.py",
-      "language": "Python",
-      "ais": 98,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 1,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)",
-        "prompt_injection_partial(1)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/include_partial_messages.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk",
-        "ClaudeSDKClient"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/hooks.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk",
-        "ClaudeSDKClient"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/max_budget_usd.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/quick_start.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -488,7 +465,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/system_prompt.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/tools_option.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -510,7 +487,52 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/filesystem_agents.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/plugin_example.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/streaming_mode.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "ClaudeSDKClient",
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (ClaudeSDKClient,claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(ClaudeSDKClient,claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/tool_permission_callback.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -533,7 +555,52 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/mcp_calculator.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/setting_sources.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk",
+        "ClaudeSDKClient"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/agents.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/mcp_calculator.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -557,7 +624,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/tool_permission_callback.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/hooks.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -580,163 +647,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/streaming_mode.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "ClaudeSDKClient",
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (ClaudeSDKClient,claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(ClaudeSDKClient,claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/stderr_callback_example.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/streaming_mode_trio.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "ClaudeSDKClient",
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (ClaudeSDKClient,claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(ClaudeSDKClient,claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/plugin_example.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/tools_option.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/agents.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/quick_start.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/setting_sources.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/filesystem_agents.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -759,7 +670,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/streaming_mode_ipython.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/streaming_mode_ipython.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -782,7 +693,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/session_stores/redis_session_store.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/max_budget_usd.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -804,7 +715,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/session_stores/postgres_session_store.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/stderr_callback_example.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -826,7 +737,30 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/session_stores/s3_session_store.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/include_partial_messages.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk",
+        "ClaudeSDKClient"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/system_prompt.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -848,7 +782,96 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/types.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/streaming_mode_trio.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "ClaudeSDKClient",
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (ClaudeSDKClient,claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(ClaudeSDKClient,claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/session_stores/redis_session_store.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/session_stores/postgres_session_store.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/session_stores/s3_session_store.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/types.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -871,7 +894,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_session_import.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_transcript_mirror.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -893,30 +916,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_types.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk",
-        "import claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(2_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_rate_limit_event_repro.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_tool_callbacks.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -938,7 +938,73 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_streaming_client.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_example_postgres_session_store.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_run_end_subprocess.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_example_redis_session_store_live.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_streaming_client.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -961,7 +1027,27 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_transcript_mirror.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_download_cli.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "subprocess/shell execution with variables (1 occurrence(s))"
+      ],
+      "signals": [
+        "agent_orchestration(claude_agent_sdk)",
+        "subprocess_variable_execution(x1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_errors.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -983,7 +1069,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_example_postgres_session_store.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_rate_limit_event_repro.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -1005,7 +1091,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_session_store_conformance.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_types.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -1013,7 +1099,8 @@
       "coverage": "full",
       "injection_vectors": 0,
       "sdk_found": [
-        "from claude_agent_sdk"
+        "from claude_agent_sdk",
+        "import claude_agent_sdk"
       ],
       "agent_patterns": [
         "claude_agent_sdk"
@@ -1022,190 +1109,12 @@
         "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
       ],
       "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
+        "ai_sdk_import(2_sdk(s)_detected)",
         "agent_orchestration(claude_agent_sdk)"
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_option_warnings.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk",
-        "ClaudeSDKClient"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_example_redis_session_store_live.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_errors.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_client.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk",
-        "ClaudeSDKClient"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_run_end_subprocess.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_tool_callbacks.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_transport.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_example_redis_session_store.py",
-      "language": "Python",
-      "ais": 80,
-      "risk": "HIGH",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from claude_agent_sdk"
-      ],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)",
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_sdk_mcp_integration.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_sdk_mcp_integration.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -1230,7 +1139,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_task_compat.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_session_store_conformance.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -1252,7 +1161,30 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_integration.py",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_client.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk",
+        "ClaudeSDKClient"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_transport.py",
       "language": "Python",
       "ais": 80,
       "risk": "HIGH",
@@ -1274,7 +1206,138 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/README.md",
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_example_redis_session_store.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_integration.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_session_import.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_task_compat.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_option_warnings.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from claude_agent_sdk"
+      ],
+      "agent_patterns": [
+        "claude_agent_sdk",
+        "ClaudeSDKClient"
+      ],
+      "dangerous_exec": [
+        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk,ClaudeSDKClient)"
+      ],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)",
+        "agent_orchestration(claude_agent_sdk,ClaudeSDKClient)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/download_cli.py",
+      "language": "Python",
+      "ais": 80,
+      "risk": "HIGH",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [
+        "claude_agent_sdk"
+      ],
+      "dangerous_exec": [
+        "subprocess/shell execution with variables (1 occurrence(s))"
+      ],
+      "signals": [
+        "agent_orchestration(claude_agent_sdk)",
+        "subprocess_variable_execution(x1)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/README.md",
       "language": "text (.md)",
       "ais": 60,
       "risk": "ELEVATED",
@@ -1295,7 +1358,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/session_stores/README.md",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/session_stores/README.md",
       "language": "text (.md)",
       "ais": 60,
       "risk": "ELEVATED",
@@ -1315,7 +1378,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/client.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/client.py",
       "language": "Python",
       "ais": 58,
       "risk": "ELEVATED",
@@ -1335,7 +1398,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/client.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/client.py",
       "language": "Python",
       "ais": 58,
       "risk": "ELEVATED",
@@ -1355,7 +1418,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/query.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/query.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1375,7 +1438,42 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/_task_compat.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/_mcp_compat.py",
+      "language": "Python",
+      "ais": 40,
+      "risk": "ELEVATED",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "import mcp",
+        "from mcp"
+      ],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": [
+        "ai_sdk_import(2_sdk(s)_detected)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/sdk_mcp_bridge.py",
+      "language": "Python",
+      "ais": 40,
+      "risk": "ELEVATED",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [
+        "from mcp"
+      ],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": [
+        "ai_sdk_import(1_sdk(s)_detected)"
+      ]
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/_task_compat.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1394,42 +1492,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/_mcp_compat.py",
-      "language": "Python",
-      "ais": 40,
-      "risk": "ELEVATED",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "import mcp",
-        "from mcp"
-      ],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": [
-        "ai_sdk_import(2_sdk(s)_detected)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/sdk_mcp_bridge.py",
-      "language": "Python",
-      "ais": 40,
-      "risk": "ELEVATED",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [
-        "from mcp"
-      ],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": [
-        "ai_sdk_import(1_sdk(s)_detected)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/transport/subprocess_cli.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/transport/subprocess_cli.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1448,7 +1511,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/testing/session_store_conformance.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/testing/session_store_conformance.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1467,7 +1530,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/download_cli.py",
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/update_version.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1486,7 +1549,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/update_cli_version.py",
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/build_wheel.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1505,7 +1568,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/_cli_version_validation.py",
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/_cli_version_validation.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1524,7 +1587,7 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/update_version.py",
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/update_cli_version.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -1543,43 +1606,20 @@
       ]
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/build_wheel.py",
-      "language": "Python",
-      "ais": 40,
-      "risk": "ELEVATED",
+      "rel_path": "claude_agent_sdk-0.2.189/.gitignore",
+      "language": "text (.gitignore)",
+      "ais": 0,
+      "risk": "NORMAL",
       "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [
-        "claude_agent_sdk"
-      ],
-      "dangerous_exec": [
-        "builds an AI agent that chooses and runs its own actions (claude_agent_sdk)"
-      ],
-      "signals": [
-        "agent_orchestration(claude_agent_sdk)"
-      ]
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_download_cli.py",
-      "language": "Python",
-      "ais": 40,
-      "risk": "ELEVATED",
-      "gss": 0,
-      "coverage": "full",
+      "coverage": "text",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
-      "dangerous_exec": [
-        "subprocess/shell execution with variables (1 occurrence(s))"
-      ],
-      "signals": [
-        "subprocess_variable_execution(x1)"
-      ]
+      "dangerous_exec": [],
+      "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/pyproject.toml",
+      "rel_path": "claude_agent_sdk-0.2.189/pyproject.toml",
       "language": "text (.toml)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1592,7 +1632,7 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/LICENSE",
+      "rel_path": "claude_agent_sdk-0.2.189/LICENSE",
       "language": "text (LICENSE)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1605,20 +1645,7 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/.gitignore",
-      "language": "text (.gitignore)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/PKG-INFO",
+      "rel_path": "claude_agent_sdk-0.2.189/PKG-INFO",
       "language": "text (PKG-INFO)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1631,33 +1658,7 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/session_stores/__init__.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/plugins/demo-plugin/commands/greet.md",
-      "language": "text (.md)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/examples/plugins/demo-plugin/.claude-plugin/plugin.json",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/plugins/demo-plugin/.claude-plugin/plugin.json",
       "language": "text (.json)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1670,7 +1671,20 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_version.py",
+      "rel_path": "claude_agent_sdk-0.2.189/examples/plugins/demo-plugin/commands/greet.md",
+      "language": "text (.md)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/examples/session_stores/__init__.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -1683,7 +1697,7 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_cli_version.py",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_version.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -1696,7 +1710,33 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/py.typed",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_errors.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_cli_version.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/py.typed",
       "language": "text (.typed)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1709,176 +1749,7 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_errors.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/transcript_mirror_batcher.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/session_import.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/sessions.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/session_store_validation.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/session_summary.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/__init__.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/session_store.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/message_parser.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/session_resume.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/session_mutations.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_internal/transport/__init__.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/testing/__init__.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/src/claude_agent_sdk/_bundled/.gitignore",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_bundled/.gitignore",
       "language": "text (.gitignore)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1891,7 +1762,306 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/requirements-build.in",
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/session_mutations.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/session_summary.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/sessions.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/transcript_mirror_batcher.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/session_resume.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/message_parser.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/session_store_validation.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/__init__.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/session_store.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/session_import.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/_client_app.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/_internal/transport/__init__.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/src/claude_agent_sdk/testing/__init__.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_changelog.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/test_build_wheel.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/tests/conftest.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/edit-issue-labels.sh",
+      "language": "Shell",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "endpoint",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/requirements-build.txt",
+      "language": "text (.txt)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/initial-setup.sh",
+      "language": "Shell",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "endpoint",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/gh.sh",
+      "language": "Shell",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "endpoint",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/test-docker.sh",
+      "language": "Shell",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "endpoint",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/check_pypi_quota.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/trust_workspace.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/requirements-build.in",
       "language": "text (.in)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1904,46 +2074,7 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/check_pypi_quota.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/edit-issue-labels.sh",
-      "language": "Shell",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "endpoint",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/initial-setup.sh",
-      "language": "Shell",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "endpoint",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/requirements-recompress.txt",
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/requirements-recompress.txt",
       "language": "text (.txt)",
       "ais": 0,
       "risk": "NORMAL",
@@ -1956,103 +2087,12 @@
       "signals": []
     },
     {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/gh.sh",
+      "rel_path": "claude_agent_sdk-0.2.189/scripts/pre-push",
       "language": "Shell",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
       "coverage": "endpoint",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/test-docker.sh",
-      "language": "Shell",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "endpoint",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/trust_workspace.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/requirements-build.txt",
-      "language": "text (.txt)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/scripts/pre-push",
-      "language": "Shell",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "endpoint",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_build_wheel.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/test_changelog.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "claude_agent_sdk-0.2.176/tests/conftest.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],

@@ -1,18 +1,18 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:59.556485Z",
+  "generated": "2026-12-01T20:14:13.345006Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
   },
   "project": "",
   "summary": {
-    "files_scanned": 33,
-    "files_flagged": 0,
+    "files_scanned": 44,
+    "files_flagged": 1,
     "critical": 0,
     "high": 0,
-    "elevated": 0,
+    "elevated": 1,
     "providers": 0,
     "frameworks": 0,
     "foreign_egress_files": 0,
@@ -26,5 +26,21 @@
   "frameworks": [],
   "agent_artifacts": [],
   "committed_credentials": [],
-  "findings": []
+  "findings": [
+    {
+      "file": "uncalled_for-0.6.3/tests/test_function_caches.py",
+      "language": "Python",
+      "risk": "ELEVATED",
+      "ais": 50,
+      "signals": [
+        "dynamic_execution(eval/exec_x1)"
+      ],
+      "flags": {
+        "foreign_egress": false,
+        "non_allied_jurisdiction": false,
+        "cost_risk": false,
+        "rogue_pattern": false
+      }
+    }
+  ]
 }

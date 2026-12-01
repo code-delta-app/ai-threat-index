@@ -1,7 +1,7 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:24.907693Z",
+  "generated": "2026-12-01T20:13:42.483742Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
@@ -28,7 +28,7 @@
   "committed_credentials": [],
   "findings": [
     {
-      "file": "package/dist/filter-B_mD-HGz.mjs",
+      "file": "package/dist/filter-DvHMSB82.mjs",
       "language": "JavaScript",
       "risk": "NORMAL",
       "ais": 18,

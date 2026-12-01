@@ -1,0 +1,16 @@
+rel_path,language,ais,risk,gss,coverage,injection_vectors,sdk_found,agent_patterns,dangerous_exec,signals
+package/dist-cjs/index.js,JavaScript,18,NORMAL,0,full,1,,,,prompt_injection_partial(1)
+package/dist-es/LoginCredentialsFetcher.js,JavaScript,18,NORMAL,0,full,1,,,,prompt_injection_partial(1)
+package/README.md,text (.md),0,NORMAL,0,text,0,,,,
+package/package.json,text (.json),0,NORMAL,0,text,0,,,,
+package/dist-types/index.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-types/fromLoginCredentials.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-types/LoginCredentialsFetcher.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-types/types.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-types/ts3.4/index.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-types/ts3.4/fromLoginCredentials.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-types/ts3.4/LoginCredentialsFetcher.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-types/ts3.4/types.d.ts,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-es/index.js,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-es/types.js,JavaScript,0,NORMAL,0,full,0,,,,
+package/dist-es/fromLoginCredentials.js,JavaScript,0,NORMAL,0,full,0,,,,

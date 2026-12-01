@@ -66,6 +66,19 @@
       "signals": []
     },
     {
+      "rel_path": "package/README.md",
+      "language": "text (.md)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
       "rel_path": "package/package.json",
       "language": "text (.json)",
       "ais": 0,
@@ -79,12 +92,12 @@
       "signals": []
     },
     {
-      "rel_path": "package/README.md",
-      "language": "text (.md)",
+      "rel_path": "package/dist/esm/types.ts",
+      "language": "JavaScript",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "text",
+      "coverage": "full",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -118,7 +131,7 @@
       "signals": []
     },
     {
-      "rel_path": "package/dist/esm/types.ts",
+      "rel_path": "package/dist/cjs/types.cts",
       "language": "JavaScript",
       "ais": 0,
       "risk": "NORMAL",
@@ -132,19 +145,6 @@
     },
     {
       "rel_path": "package/dist/cjs/index.d.cts",
-      "language": "JavaScript",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "package/dist/cjs/types.cts",
       "language": "JavaScript",
       "ais": 0,
       "risk": "NORMAL",

@@ -1,14 +1,14 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:40.347102Z",
+  "generated": "2026-12-01T20:14:02.910704Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
   },
   "project": "",
   "summary": {
-    "files_scanned": 33,
+    "files_scanned": 34,
     "files_flagged": 1,
     "critical": 0,
     "high": 0,
@@ -28,7 +28,7 @@
   "committed_credentials": [],
   "findings": [
     {
-      "file": "typing_inspection-0.4.4/src/typing_inspection/typing_objects.py",
+      "file": "typing_inspection-0.4.5/src/typing_inspection/typing_objects.py",
       "language": "Python",
       "risk": "ELEVATED",
       "ais": 50,

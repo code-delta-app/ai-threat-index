@@ -23,21 +23,8 @@
   },
   "files": [
     {
-      "rel_path": "package/index.d.ts",
-      "language": "JavaScript",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "package/package.json",
-      "language": "text (.json)",
+      "rel_path": "package/readme.md",
+      "language": "text (.md)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -62,8 +49,8 @@
       "signals": []
     },
     {
-      "rel_path": "package/readme.md",
-      "language": "text (.md)",
+      "rel_path": "package/license",
+      "language": "text (license)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -75,8 +62,21 @@
       "signals": []
     },
     {
-      "rel_path": "package/license",
-      "language": "text (license)",
+      "rel_path": "package/index.d.ts",
+      "language": "JavaScript",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "package/package.json",
+      "language": "text (.json)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,

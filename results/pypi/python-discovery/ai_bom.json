@@ -1,18 +1,18 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:44.269779Z",
+  "generated": "2026-12-01T20:14:07.212016Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
   },
   "project": "",
   "summary": {
-    "files_scanned": 69,
-    "files_flagged": 3,
+    "files_scanned": 73,
+    "files_flagged": 1,
     "critical": 0,
     "high": 1,
-    "elevated": 2,
+    "elevated": 0,
     "providers": 0,
     "frameworks": 0,
     "foreign_egress_files": 0,
@@ -28,12 +28,12 @@
   "committed_credentials": [],
   "findings": [
     {
-      "file": "python_discovery-1.9.0/src/python_discovery/_py_info_collect.py",
+      "file": "python_discovery-1.9.9/src/python_discovery/_py_info_collect.py",
       "language": "Python",
       "risk": "HIGH",
       "ais": 70,
       "signals": [
-        "dynamic_execution(eval/exec_x3)",
+        "dynamic_execution(eval/exec_x2)",
         "dynamic_import(x1)"
       ],
       "flags": {
@@ -44,12 +44,12 @@
       }
     },
     {
-      "file": "python_discovery-1.9.0/tests/windows/conftest.py",
+      "file": "python_discovery-1.9.9/tests/python_discovery/_windows/conftest.py",
       "language": "Python",
-      "risk": "ELEVATED",
-      "ais": 50,
+      "risk": "NORMAL",
+      "ais": 20,
       "signals": [
-        "dynamic_execution(eval/exec_x1)"
+        "dynamic_import(x1)"
       ],
       "flags": {
         "foreign_egress": false,
@@ -59,22 +59,7 @@
       }
     },
     {
-      "file": "python_discovery-1.9.0/tests/test_py_info_collect.py",
-      "language": "Python",
-      "risk": "ELEVATED",
-      "ais": 40,
-      "signals": [
-        "subprocess_variable_execution(x1)"
-      ],
-      "flags": {
-        "foreign_egress": false,
-        "non_allied_jurisdiction": false,
-        "cost_risk": false,
-        "rogue_pattern": false
-      }
-    },
-    {
-      "file": "python_discovery-1.9.0/src/python_discovery/_cached_py_info.py",
+      "file": "python_discovery-1.9.9/src/python_discovery/_cached_py_info.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,

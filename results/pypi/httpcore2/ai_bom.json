@@ -1,14 +1,14 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:41.347287Z",
+  "generated": "2026-12-01T20:14:04.083924Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
   },
   "project": "",
   "summary": {
-    "files_scanned": 38,
+    "files_scanned": 39,
     "files_flagged": 0,
     "critical": 0,
     "high": 0,
@@ -28,7 +28,7 @@
   "committed_credentials": [],
   "findings": [
     {
-      "file": "httpcore2-2.16.0/httpcore2/_async/http11.py",
+      "file": "httpcore2-2.17.0/httpcore2/_sync/http2.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,
@@ -43,7 +43,7 @@
       }
     },
     {
-      "file": "httpcore2-2.16.0/httpcore2/_async/connection.py",
+      "file": "httpcore2-2.17.0/httpcore2/_sync/connection.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,
@@ -58,7 +58,7 @@
       }
     },
     {
-      "file": "httpcore2-2.16.0/httpcore2/_async/http2.py",
+      "file": "httpcore2-2.17.0/httpcore2/_sync/http11.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,
@@ -73,7 +73,7 @@
       }
     },
     {
-      "file": "httpcore2-2.16.0/httpcore2/_sync/http11.py",
+      "file": "httpcore2-2.17.0/httpcore2/_async/http2.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,
@@ -88,7 +88,7 @@
       }
     },
     {
-      "file": "httpcore2-2.16.0/httpcore2/_sync/connection.py",
+      "file": "httpcore2-2.17.0/httpcore2/_async/connection.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,
@@ -103,7 +103,7 @@
       }
     },
     {
-      "file": "httpcore2-2.16.0/httpcore2/_sync/http2.py",
+      "file": "httpcore2-2.17.0/httpcore2/_async/http11.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,

@@ -1,0 +1,16 @@
+rel_path,language,ais,risk,gss,coverage,injection_vectors,sdk_found,agent_patterns,dangerous_exec,signals
+opentelemetry_exporter_otlp_common-0.66b3/tests/test_exporter_metrics.py,Python,40,ELEVATED,0,full,0,http:localhost:4318,,,ai_http_endpoint(local:localhost:4318)
+opentelemetry_exporter_otlp_common-0.66b3/.gitignore,text (.gitignore),0,NORMAL,0,text,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/pyproject.toml,text (.toml),0,NORMAL,0,text,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/LICENSE,text (LICENSE),0,NORMAL,0,text,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/PKG-INFO,text (PKG-INFO),0,NORMAL,0,text,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/README.rst,text (.rst),0,NORMAL,0,text,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/src/opentelemetry/exporter/otlp/common/_exporter_metrics.py,Python,0,NORMAL,0,full,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/src/opentelemetry/exporter/otlp/common/http.py,Python,0,NORMAL,0,full,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/src/opentelemetry/exporter/otlp/common/_aggregation.py,Python,0,NORMAL,0,full,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/src/opentelemetry/exporter/otlp/common/__init__.py,Python,0,NORMAL,0,full,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/src/opentelemetry/exporter/otlp/common/py.typed,text (.typed),0,NORMAL,0,text,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/src/opentelemetry/exporter/otlp/common/version/__init__.py,Python,0,NORMAL,0,full,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/tests/test_http_client.py,Python,0,NORMAL,0,full,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/tests/__init__.py,Python,0,NORMAL,0,full,0,,,,
+opentelemetry_exporter_otlp_common-0.66b3/tests/test_aggregation.py,Python,0,NORMAL,0,full,0,,,,

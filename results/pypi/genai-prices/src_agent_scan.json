@@ -32,7 +32,7 @@
   },
   "files": [
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/data.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/data.py",
       "language": "Python",
       "ais": 40,
       "risk": "ELEVATED",
@@ -61,33 +61,7 @@
       ]
     },
     {
-      "rel_path": "genai_prices-0.2.1/pyproject.toml",
-      "language": "text (.toml)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "genai_prices-0.2.1/LICENSE",
-      "language": "text (LICENSE)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "genai_prices-0.2.1/.gitignore",
+      "rel_path": "genai_prices-0.2.5/.gitignore",
       "language": "text (.gitignore)",
       "ais": 0,
       "risk": "NORMAL",
@@ -100,7 +74,33 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/PKG-INFO",
+      "rel_path": "genai_prices-0.2.5/pyproject.toml",
+      "language": "text (.toml)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "genai_prices-0.2.5/LICENSE",
+      "language": "text (LICENSE)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "genai_prices-0.2.5/PKG-INFO",
       "language": "text (PKG-INFO)",
       "ais": 0,
       "risk": "NORMAL",
@@ -113,7 +113,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/README.md",
+      "rel_path": "genai_prices-0.2.5/README.md",
       "language": "text (.md)",
       "ais": 0,
       "risk": "NORMAL",
@@ -126,7 +126,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/data_snapshot.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/data_snapshot.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -139,7 +139,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/_cli.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/types.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -152,7 +152,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/types.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/_cli.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -165,7 +165,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/validation.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/update_prices.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -178,7 +178,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/update_prices.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/__main__.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -191,7 +191,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/data_units.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/_usage.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -204,7 +204,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/_usage.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/data_units.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -217,7 +217,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/__init__.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/units.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -230,7 +230,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/units.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/__init__.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -243,7 +243,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/decompose.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/decompose.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -256,7 +256,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/py.typed",
+      "rel_path": "genai_prices-0.2.5/genai_prices/py.typed",
       "language": "text (.typed)",
       "ais": 0,
       "risk": "NORMAL",
@@ -269,7 +269,7 @@
       "signals": []
     },
     {
-      "rel_path": "genai_prices-0.2.1/genai_prices/__main__.py",
+      "rel_path": "genai_prices-0.2.5/genai_prices/validation.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",

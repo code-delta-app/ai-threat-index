@@ -23,7 +23,7 @@
   },
   "files": [
     {
-      "rel_path": "package/dist/filter-B_mD-HGz.mjs",
+      "rel_path": "package/dist/filter-DvHMSB82.mjs",
       "language": "JavaScript",
       "ais": 18,
       "risk": "NORMAL",
@@ -51,19 +51,6 @@
       "signals": []
     },
     {
-      "rel_path": "package/package.json",
-      "language": "text (.json)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
       "rel_path": "package/README.md",
       "language": "text (.md)",
       "ais": 0,
@@ -77,12 +64,12 @@
       "signals": []
     },
     {
-      "rel_path": "package/dist/index.mjs",
-      "language": "JavaScript",
+      "rel_path": "package/package.json",
+      "language": "text (.json)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "full",
+      "coverage": "text",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -103,7 +90,7 @@
       "signals": []
     },
     {
-      "rel_path": "package/dist/filter/index.mjs",
+      "rel_path": "package/dist/index.mjs",
       "language": "JavaScript",
       "ais": 0,
       "risk": "NORMAL",
@@ -117,6 +104,19 @@
     },
     {
       "rel_path": "package/dist/filter/index.d.mts",
+      "language": "JavaScript",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "package/dist/filter/index.mjs",
       "language": "JavaScript",
       "ais": 0,
       "risk": "NORMAL",

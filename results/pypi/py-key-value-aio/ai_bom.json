@@ -1,7 +1,7 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:57.325510Z",
+  "generated": "2026-12-01T20:14:19.133542Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
@@ -28,7 +28,7 @@
   "committed_credentials": [],
   "findings": [
     {
-      "file": "py_key_value_aio-0.4.6/src/key_value/__init__.py",
+      "file": "py_key_value_aio-0.5.0/src/key_value/__init__.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 20,

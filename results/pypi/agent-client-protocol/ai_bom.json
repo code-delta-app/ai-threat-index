@@ -1,14 +1,14 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T10:07:31.730350Z",
+  "generated": "2026-12-01T20:25:38.282585Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"
   },
   "project": "",
   "summary": {
-    "files_scanned": 123,
+    "files_scanned": 165,
     "files_flagged": 0,
     "critical": 0,
     "high": 0,
@@ -28,7 +28,7 @@
   "committed_credentials": [],
   "findings": [
     {
-      "file": "agent_client_protocol-0.12.1/src/acp/helpers.py",
+      "file": "agent_client_protocol-1.1.0/src/acp/_protocol_adapters.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,
@@ -43,7 +43,7 @@
       }
     },
     {
-      "file": "agent_client_protocol-0.12.1/src/acp/client/router.py",
+      "file": "agent_client_protocol-1.1.0/tests/test_v2_runtime.py",
       "language": "Python",
       "risk": "NORMAL",
       "ais": 18,

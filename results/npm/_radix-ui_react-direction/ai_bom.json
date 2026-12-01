@@ -1,7 +1,7 @@
 {
   "bom_format": "CodeDelta-AI-BOM",
   "spec_version": "1.2",
-  "generated": "2026-11-01T09:56:36.206444Z",
+  "generated": "2026-12-01T20:13:56.599641Z",
   "tool": {
     "name": "CodeDelta",
     "component": "Agent Scan (AIS)"

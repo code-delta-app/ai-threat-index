@@ -1,15 +1,15 @@
 {
   "summary": {
-    "total_files": 69,
-    "flagged_files": 3,
+    "total_files": 73,
+    "flagged_files": 1,
     "critical_files": 0,
     "high_files": 1,
-    "elevated_files": 2,
-    "normal_files": 66,
-    "flagged_ai_files": 1,
-    "flagged_exec_only_files": 2,
+    "elevated_files": 0,
+    "normal_files": 72,
+    "flagged_ai_files": 0,
+    "flagged_exec_only_files": 1,
     "mode": "snapshot",
-    "summary_text": "Scanned 69 file(s): 0 CRITICAL, 1 HIGH, 2 ELEVATED. Coverage: 35 file(s) with full language rules, 7 at endpoint level (shell/CI recipes and Objective-C: endpoint and launch rules), 0 binary file(s) examined through their printable text (images, PDFs, archives, executables, models: endpoints, encoded payloads and the language rules at HIGH/CRITICAL), 27 at text-level (endpoints, encoded payloads and dangerous Markdown code blocks; ELEVATED at most). "
+    "summary_text": "Scanned 73 file(s): 0 CRITICAL, 1 HIGH, 0 ELEVATED. Coverage: 35 file(s) with full language rules, 8 at endpoint level (shell/CI recipes and Objective-C: endpoint and launch rules), 0 binary file(s) examined through their printable text (images, PDFs, archives, executables, models: endpoints, encoded payloads and the language rules at HIGH/CRITICAL), 30 at text-level (endpoints, encoded payloads and dangerous Markdown code blocks; ELEVATED at most). "
   },
   "sdk_inventory": {},
   "agent_artifacts": {
@@ -23,7 +23,7 @@
   },
   "files": [
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_py_info_collect.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_py_info_collect.py",
       "language": "Python",
       "ais": 70,
       "risk": "HIGH",
@@ -33,49 +33,30 @@
       "sdk_found": [],
       "agent_patterns": [],
       "dangerous_exec": [
-        "eval/exec found (3 occurrence(s))"
+        "eval/exec found (2 occurrence(s))"
       ],
       "signals": [
-        "dynamic_execution(eval/exec_x3)",
+        "dynamic_execution(eval/exec_x2)",
         "dynamic_import(x1)"
       ]
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/windows/conftest.py",
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/_windows/conftest.py",
       "language": "Python",
-      "ais": 50,
-      "risk": "ELEVATED",
+      "ais": 20,
+      "risk": "NORMAL",
       "gss": 0,
       "coverage": "full",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
-      "dangerous_exec": [
-        "eval/exec found (1 occurrence(s))"
-      ],
+      "dangerous_exec": [],
       "signals": [
-        "dynamic_execution(eval/exec_x1)"
+        "dynamic_import(x1)"
       ]
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/test_py_info_collect.py",
-      "language": "Python",
-      "ais": 40,
-      "risk": "ELEVATED",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [
-        "subprocess/shell execution with variables (1 occurrence(s))"
-      ],
-      "signals": [
-        "subprocess_variable_execution(x1)"
-      ]
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_cached_py_info.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_cached_py_info.py",
       "language": "Python",
       "ais": 18,
       "risk": "NORMAL",
@@ -90,59 +71,7 @@
       ]
     },
     {
-      "rel_path": "python_discovery-1.9.0/pyproject.toml",
-      "language": "text (.toml)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/LICENSE",
-      "language": "text (LICENSE)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/CODE_OF_CONDUCT.md",
-      "language": "text (.md)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tox.toml",
-      "language": "text (.toml)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/.gitignore",
+      "rel_path": "python_discovery-1.9.9/.gitignore",
       "language": "text (.gitignore)",
       "ais": 0,
       "risk": "NORMAL",
@@ -155,46 +84,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/PKG-INFO",
-      "language": "text (PKG-INFO)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/README.md",
-      "language": "text (.md)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/.pre-commit-config.yaml",
-      "language": "text (.yaml)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/pylock.toml",
+      "rel_path": "python_discovery-1.9.9/pyproject.toml",
       "language": "text (.toml)",
       "ais": 0,
       "risk": "NORMAL",
@@ -207,7 +97,124 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.readthedocs.yml",
+      "rel_path": "python_discovery-1.9.9/LICENSE",
+      "language": "text (LICENSE)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/.pre-commit-config.yaml",
+      "language": "text (.yaml)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/hatch_build.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/PKG-INFO",
+      "language": "text (PKG-INFO)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/CONTRIBUTING.md",
+      "language": "text (.md)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tox.toml",
+      "language": "text (.toml)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/CODE_OF_CONDUCT.md",
+      "language": "text (.md)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/README.md",
+      "language": "text (.md)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/.readthedocs.yaml",
+      "language": "text (.yaml)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/.readthedocs.yml",
       "language": "text (.yml)",
       "ais": 0,
       "risk": "NORMAL",
@@ -220,8 +227,8 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.readthedocs.yaml",
-      "language": "text (.yaml)",
+      "rel_path": "python_discovery-1.9.9/.python-sbom-revision",
+      "language": "text (.python-sbom-revision)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -233,8 +240,8 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/docs/contributing.rst",
-      "language": "text (.rst)",
+      "rel_path": "python_discovery-1.9.9/pylock.toml",
+      "language": "text (.toml)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -246,33 +253,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/docs/index.rst",
-      "language": "text (.rst)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/changelog.rst",
-      "language": "text (.rst)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/conf.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_discovery.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -285,137 +266,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/docs/explanation.rst",
-      "language": "text (.rst)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/_static/github.svg",
-      "language": "SVG",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/_static/custom.css",
-      "language": "text (.css)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/_static/logo.svg",
-      "language": "SVG",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/changelog/template.jinja2",
-      "language": "text (.jinja2)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/reference/environment-variables.rst",
-      "language": "text (.rst)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/reference/api.rst",
-      "language": "text (.rst)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/how-to/standalone-usage.rst",
-      "language": "text (.rst)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/docs/tutorial/getting-started.rst",
-      "language": "text (.rst)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tasks/old_target_check.sh",
-      "language": "Shell",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "endpoint",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tasks/old_target_check.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_about.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -428,7 +279,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_py_spec.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_py_spec.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -441,7 +292,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_specifier.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_py_info.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -454,7 +305,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_compat.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_specifier.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -467,7 +318,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_cache.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_compat.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -480,7 +331,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_discovery.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/__init__.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -493,7 +344,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/__init__.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_cache.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -506,7 +357,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/py.typed",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/py.typed",
       "language": "text (.typed)",
       "ais": 0,
       "risk": "NORMAL",
@@ -519,7 +370,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_py_info.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_windows/_pep514.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -532,7 +383,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_windows/_propose.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_windows/_propose.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -545,7 +396,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_windows/__init__.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_windows/_cancel_io.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -558,7 +409,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/src/python_discovery/_windows/_pep514.py",
+      "rel_path": "python_discovery-1.9.9/src/python_discovery/_windows/__init__.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -571,7 +422,202 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/release.yaml",
+      "rel_path": "python_discovery-1.9.9/tests/test_cache_recovery.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/test_about.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/conftest.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/test_py_spec.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/test_iter_interpreters.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/test_py_info_collect.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/test_py_spec_extra.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/test_discovery.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/test_py_info.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/test_cache.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/test_compat.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/test_cached_py_info.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/test_specifier.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/_windows/winreg_mock_values.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/tests/python_discovery/_windows/test_pep514.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/.github/release.yaml",
       "language": "text (.yaml)",
       "ais": 0,
       "risk": "NORMAL",
@@ -584,7 +630,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/SECURITY.md",
+      "rel_path": "python_discovery-1.9.9/.github/SECURITY.md",
       "language": "text (.md)",
       "ais": 0,
       "risk": "NORMAL",
@@ -597,7 +643,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/THREAT_MODEL.md",
+      "rel_path": "python_discovery-1.9.9/.github/THREAT_MODEL.md",
       "language": "text (.md)",
       "ais": 0,
       "risk": "NORMAL",
@@ -610,7 +656,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/FUNDING.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/dependabot.yaml",
       "language": "text (.yaml)",
       "ais": 0,
       "risk": "NORMAL",
@@ -623,7 +669,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/dependabot.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/FUNDING.yaml",
       "language": "text (.yaml)",
       "ais": 0,
       "risk": "NORMAL",
@@ -636,7 +682,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/workflows/news.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/workflows/release.yaml",
       "language": "CI recipe",
       "ais": 0,
       "risk": "NORMAL",
@@ -649,7 +695,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/workflows/release.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/workflows/codeql.yaml",
       "language": "CI recipe",
       "ais": 0,
       "risk": "NORMAL",
@@ -662,7 +708,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/workflows/upgrade-release-tools.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/workflows/scorecard.yaml",
       "language": "CI recipe",
       "ais": 0,
       "risk": "NORMAL",
@@ -675,7 +721,20 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/workflows/prepare-release.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/workflows/actions.lock",
+      "language": "text (.lock)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/.github/workflows/check.yaml",
       "language": "CI recipe",
       "ais": 0,
       "risk": "NORMAL",
@@ -688,7 +747,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/workflows/check.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/workflows/news.yaml",
       "language": "CI recipe",
       "ais": 0,
       "risk": "NORMAL",
@@ -701,7 +760,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/.github/workflows/codeql.yaml",
+      "rel_path": "python_discovery-1.9.9/.github/workflows/upgrade-release-tools.yaml",
       "language": "CI recipe",
       "ais": 0,
       "risk": "NORMAL",
@@ -714,7 +773,20 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/test_discovery_extra.py",
+      "rel_path": "python_discovery-1.9.9/.github/workflows/prepare-release.yaml",
+      "language": "CI recipe",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "endpoint",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/conf.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -727,8 +799,112 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/test_py_spec_extra.py",
-      "language": "Python",
+      "rel_path": "python_discovery-1.9.9/docs/changelog.rst",
+      "language": "text (.rst)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/contributing.rst",
+      "language": "text (.rst)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/explanation.rst",
+      "language": "text (.rst)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/index.rst",
+      "language": "text (.rst)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/how-to/standalone-usage.rst",
+      "language": "text (.rst)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/changelog/template.jinja2",
+      "language": "text (.jinja2)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/reference/api.rst",
+      "language": "text (.rst)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/reference/environment-variables.rst",
+      "language": "text (.rst)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/_static/logo.svg",
+      "language": "SVG",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -740,8 +916,21 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/test_py_info_extra.py",
-      "language": "Python",
+      "rel_path": "python_discovery-1.9.9/docs/_static/custom.css",
+      "language": "text (.css)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "python_discovery-1.9.9/docs/_static/github.svg",
+      "language": "SVG",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -753,12 +942,12 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/test_cached_py_info.py",
-      "language": "Python",
+      "rel_path": "python_discovery-1.9.9/docs/tutorial/getting-started.rst",
+      "language": "text (.rst)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "full",
+      "coverage": "text",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -766,12 +955,12 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/conftest.py",
-      "language": "Python",
+      "rel_path": "python_discovery-1.9.9/tasks/old_target_check.sh",
+      "language": "Shell",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "full",
+      "coverage": "endpoint",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -779,150 +968,7 @@
       "signals": []
     },
     {
-      "rel_path": "python_discovery-1.9.0/tests/test_iter_interpreters.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/test_specifier.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/test_cache_recovery.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/test_query_timeout.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/test_cache.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/test_py_spec.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/test_discovery.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/windows/test_windows.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/windows/test_windows_pep514.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/windows/winreg_mock_values.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/py_info/test_py_info.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "python_discovery-1.9.0/tests/py_info/test_py_info_exe_based_of.py",
+      "rel_path": "python_discovery-1.9.9/tasks/old_target_check.py",
       "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
@@ -936,10 +982,10 @@
     }
   ],
   "build_surface": {
-    "total": 7,
+    "total": 9,
     "counts": {
       "build": 1,
-      "ci": 6,
+      "ci": 8,
       "packaging": 0,
       "dependency": 0,
       "hook": 0,

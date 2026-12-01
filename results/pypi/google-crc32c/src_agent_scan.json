@@ -36,6 +36,19 @@
       "signals": []
     },
     {
+      "rel_path": "google_crc32c-1.9.0/MANIFEST.in",
+      "language": "text (.in)",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "text",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
       "rel_path": "google_crc32c-1.9.0/LICENSE",
       "language": "text (LICENSE)",
       "ais": 0,
@@ -49,8 +62,8 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/MANIFEST.in",
-      "language": "text (.in)",
+      "rel_path": "google_crc32c-1.9.0/setup.cfg",
+      "language": "text (.cfg)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -75,19 +88,6 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/README.md",
-      "language": "text (.md)",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "text",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
       "rel_path": "google_crc32c-1.9.0/setup.py",
       "language": "Python",
       "ais": 0,
@@ -101,8 +101,8 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/setup.cfg",
-      "language": "text (.cfg)",
+      "rel_path": "google_crc32c-1.9.0/README.md",
+      "language": "text (.md)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -114,12 +114,12 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/__config__.py",
-      "language": "Python",
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c.egg-info/dependency_links.txt",
+      "language": "text (.txt)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "full",
+      "coverage": "text",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -127,12 +127,12 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/cext.py",
-      "language": "Python",
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c.egg-info/zip-safe",
+      "language": "text (zip-safe)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "full",
+      "coverage": "text",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -140,60 +140,8 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/python.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/__init__.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/_crc32c.c",
-      "language": "C",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/_checksum.py",
-      "language": "Python",
-      "ais": 0,
-      "risk": "NORMAL",
-      "gss": 0,
-      "coverage": "full",
-      "injection_vectors": 0,
-      "sdk_found": [],
-      "agent_patterns": [],
-      "dangerous_exec": [],
-      "signals": []
-    },
-    {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/py.typed",
-      "language": "text (.typed)",
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c.egg-info/PKG-INFO",
+      "language": "text (PKG-INFO)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
@@ -231,12 +179,12 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c.egg-info/PKG-INFO",
-      "language": "text (PKG-INFO)",
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/cext.py",
+      "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "text",
+      "coverage": "full",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -244,12 +192,12 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c.egg-info/dependency_links.txt",
-      "language": "text (.txt)",
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/_checksum.py",
+      "language": "Python",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
-      "coverage": "text",
+      "coverage": "full",
       "injection_vectors": 0,
       "sdk_found": [],
       "agent_patterns": [],
@@ -257,8 +205,60 @@
       "signals": []
     },
     {
-      "rel_path": "google_crc32c-1.9.0/src/google_crc32c.egg-info/zip-safe",
-      "language": "text (zip-safe)",
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/_crc32c.c",
+      "language": "C",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/__config__.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/__init__.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/python.py",
+      "language": "Python",
+      "ais": 0,
+      "risk": "NORMAL",
+      "gss": 0,
+      "coverage": "full",
+      "injection_vectors": 0,
+      "sdk_found": [],
+      "agent_patterns": [],
+      "dangerous_exec": [],
+      "signals": []
+    },
+    {
+      "rel_path": "google_crc32c-1.9.0/src/google_crc32c/py.typed",
+      "language": "text (.typed)",
       "ais": 0,
       "risk": "NORMAL",
       "gss": 0,
