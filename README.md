@@ -41,88 +41,89 @@ until the finding is resolved.
 
 | Ecosystem | Package | Files scanned | Flagged files | AI providers | Credential-format matches | Install hooks | Build fetchers |
 |---|---|---|---|---|---|---|---|
-| npm | _ai-sdk_provider | 282 | 0 | 0 | 0 | 0 | 0 |
-| npm | _aws-sdk_credential-provider-login | 15 | 0 | 0 | 0 | 0 | 0 |
-| npm | _aws-sdk_nested-clients | 357 | 0 | 0 | 0 | 0 | 0 |
-| npm | _aws_lambda-invoke-store | 7 | 0 | 0 | 0 | 0 | 0 |
-| npm | _babel_helper-globals | 6 | 0 | 0 | 0 | 0 | 0 |
-| npm | _eslint_config-helpers | 10 | 0 | 0 | 0 | 0 | 0 |
-| npm | _img_colour | 6 | 0 | 0 | 0 | 0 | 0 |
-| npm | _inquirer_ansi | 5 | 0 | 0 | 0 | 0 | 0 |
-| npm | _jridgewell_remapping | 32 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_number | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_primitive | 21 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-arrow | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-collection | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-compose-refs | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-context | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-dialog | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-direction | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-dismissable-layer | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-focus-guards | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-focus-scope | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-id | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-popper | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-portal | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-presence | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-primitive | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-roving-focus | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-slot | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-tabs | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-use-callback-ref | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-use-controllable-state | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-use-effect-event | 11 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-use-layout-effect | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-use-rect | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-use-size | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_react-visually-hidden | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _radix-ui_rect | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | _rolldown_pluginutils | 8 | 0 | 0 | 0 | 0 | 0 |
-| npm | _tailwindcss_node | 11 | 0 | 0 | 0 | 0 | 0 |
-| npm | _typescript-eslint_project-service | 11 | 0 | 0 | 0 | 0 | 0 |
-| npm | _typescript-eslint_tsconfig-utils | 9 | 0 | 0 | 0 | 0 | 0 |
-| npm | get-proto | 15 | 0 | 0 | 0 | 0 | 0 |
-| npm | math-intrinsics | 38 | 0 | 0 | 0 | 0 | 0 |
-| npm | napi-postinstall | 28 | 0 | 0 | 0 | 0 | 0 |
-| npm | obug | 11 | 0 | 0 | 0 | 0 | 0 |
-| npm | own-keys | 11 | 0 | 0 | 0 | 0 | 0 |
-| npm | safe-push-apply | 11 | 0 | 0 | 0 | 0 | 0 |
-| npm | set-proto | 15 | 0 | 0 | 0 | 0 | 0 |
-| npm | unrs-resolver | 6 | 0 | 0 | 0 | 0 | 0 |
-| npm | use-sync-external-store | 18 | 0 | 0 | 0 | 0 | 0 |
-| npm | wsl-utils | 6 | 0 | 0 | 0 | 0 | 0 |
-| pypi | agent-client-protocol | 165 | 0 | 0 | 0 | 0 | 0 |
-| pypi | ast-serialize | 1582 | 1 (ELEVATED:1) | 0 | 0 | 0 | 0 |
-| pypi | backports.zstd | 196 | 4 (ELEVATED:4) | 0 | 0 | 0 | 0 |
-| pypi | claude-agent-sdk | 110 | 72 (ELEVATED:14 HIGH:58) | 1 | 0 | 0 | 0 |
-| pypi | ddtrace-internal | 13 | 1 (ELEVATED:1) | 0 | 0 | 0 | 0 |
-| pypi | fastar | 28 | 0 | 0 | 0 | 0 | 0 |
-| pypi | fastmcp-slim | 291 | 229 (ELEVATED:213 HIGH:16) | 3 | 0 | 0 | 0 |
-| pypi | flask-cors | 63 | 0 | 0 | 0 | 0 | 1 |
-| pypi | genai-prices | 18 | 1 (ELEVATED:1) | 8 | 0 | 0 | 0 |
-| pypi | google-crc32c | 20 | 0 | 0 | 0 | 1 | 0 |
-| pypi | griffelib | 88 | 0 | 0 | 0 | 0 | 0 |
-| pypi | hf-xet | 329 | 0 | 0 | 0 | 0 | 0 |
-| pypi | httpcore2 | 39 | 0 | 0 | 0 | 0 | 0 |
-| pypi | httpx2 | 38 | 0 | 0 | 0 | 0 | 0 |
-| pypi | ipython-pygments-lexers | 6 | 0 | 0 | 0 | 0 | 0 |
-| pypi | langchain-protocol | 8 | 0 | 0 | 0 | 0 | 0 |
-| pypi | langgraph-prebuilt | 37 | 11 (ELEVATED:10 HIGH:1) | 0 | 0 | 0 | 0 |
-| pypi | librt | 151 | 0 | 0 | 0 | 1 | 0 |
-| pypi | llama-cloud-services | 33 | 8 (ELEVATED:7 HIGH:1) | 0 | 0 | 0 | 0 |
-| pypi | nest-asyncio2 | 33 | 1 (ELEVATED:1) | 0 | 0 | 0 | 0 |
-| pypi | opentelemetry-exporter-http-transport | 15 | 0 | 0 | 0 | 0 | 0 |
-| pypi | opentelemetry-exporter-otlp-common | 15 | 1 (ELEVATED:1) | 1 | 0 | 0 | 0 |
-| pypi | polars-runtime-32 | 2382 | 0 | 0 | 0 | 0 | 0 |
-| pypi | py-key-value-aio | 125 | 0 | 0 | 0 | 0 | 0 |
-| pypi | pydantic-graph | 20 | 0 | 0 | 0 | 0 | 0 |
-| pypi | python-discovery | 73 | 1 (HIGH:1) | 0 | 0 | 0 | 0 |
-| pypi | pytokens | 21 | 1 (ELEVATED:1) | 0 | 0 | 0 | 0 |
-| pypi | rfc3987-syntax | 16 | 0 | 0 | 0 | 0 | 0 |
-| pypi | strands-agents | 895 | 430 (ELEVATED:396 HIGH:34) | 11 | 0 | 0 | 0 |
-| pypi | ty | 4558 | 4 (ELEVATED:4) | 0 | 0 | 0 | 0 |
-| pypi | typing-inspection | 34 | 1 (ELEVATED:1) | 0 | 0 | 0 | 0 |
-| pypi | uncalled-for | 44 | 1 (ELEVATED:1) | 0 | 0 | 0 | 0 |
+| npm | _ai-sdk_provider | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _aws-sdk_credential-provider-login | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _aws-sdk_nested-clients | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _aws_lambda-invoke-store | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _babel_helper-globals | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _capcut_jianying-mcp | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _eslint_config-helpers | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _exodus_bytes | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _img_colour | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _inquirer_ansi | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _isaacs_nonrecursive-glob-match | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _jridgewell_remapping | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _opentelemetry_sdk-trace | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _pnpm_exe.linux-x64 | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_primitive | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-arrow | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-collection | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-compose-refs | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-context | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-dialog | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-direction | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-dismissable-layer | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-focus-guards | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-focus-scope | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-id | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-popper | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-portal | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-presence | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-primitive | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-roving-focus | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-slot | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-tabs | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-use-callback-ref | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-use-controllable-state | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-use-effect-event | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-use-is-hydrated | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-use-layout-effect | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-use-rect | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-use-size | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_react-visually-hidden | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _radix-ui_rect | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _rolldown_pluginutils | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _tailwindcss_node | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _typescript-eslint_project-service | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | _typescript-eslint_tsconfig-utils | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | napi-postinstall | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | obug | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | unrs-resolver | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | use-sync-external-store | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| npm | wsl-utils | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | agent-client-protocol | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | ast-serialize | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | backports.zstd | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | claude-agent-sdk | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | ddtrace-internal | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | fastar | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | fastmcp-slim | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | flask-cors | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | genai-prices | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | google-crc32c | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | griffelib | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | httpcore2 | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | httpx2 | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | ipython-pygments-lexers | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | langchain-protocol | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | langgraph-prebuilt | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | lazy-importer | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | librt | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | llama-cloud-services | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | mcp-types | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | meteorjson | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | nest-asyncio2 | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | opentelemetry-exporter-http-transport | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | opentelemetry-exporter-otlp-common | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | polars-runtime-32 | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | py-key-value-aio | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | python-discovery | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | rfc3987-syntax | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | strands-agents | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | ty | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | typing-inspection | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | uncalled-for | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+| pypi | uv-build | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 <!-- RESULTS:END -->
 
 ---
